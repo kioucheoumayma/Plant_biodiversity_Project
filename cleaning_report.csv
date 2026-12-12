@@ -1,0 +1,6 @@
+variable,missing_values_before_cleaning,imputation_method
+Temperature,0,Median
+Rainfall,5,Median
+Height,4,Median
+Leaf_area,5,Median
+Biomass,3,Median
